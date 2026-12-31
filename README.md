@@ -1,6 +1,6 @@
 # Corporate Writing Skills
 
-English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md)
+English | [繁體中文（香港）](README.zh-HK.md) | [简体中文](README.zh-CN.md)
 
 ![Skills](https://img.shields.io/badge/Format-Agent%20Skill-2F2FE4?style=flat-square)
 ![Workflow](https://img.shields.io/badge/Workflow-Five--Phase-2F2FE4?style=flat-square)
@@ -179,7 +179,7 @@ corporate-writing-skills/
 │       ├── README.md
 │       └── BUNDLED.md                     # upstream and update path
 ├── LICENSE
-└── README.md / README.zh-CN.md / README.zh-TW.md
+└── README.md / README.zh-CN.md / README.zh-HK.md
 ```
 
 ## Design Notes
@@ -207,3 +207,27 @@ corporate-writing-skills/
 - `humanizer-zh` — MIT, [歸藏](https://github.com/op7418/Humanizer-zh), a Chinese translation of `blader/humanizer` drawing on [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop). Redistributed unmodified with its licence intact.
 - `guardian-style-writing` — authored for this bundle, drawing on [The Guardian style guide](https://www.theguardian.com/guardian-observer-style-guide-a).
 - `corporate-writing-skills` — authored for this bundle.
+
+## Frequently Asked Questions
+
+**What makes this different from a generic writing prompt?**  
+It enforces a five-phase communication workflow (purpose → stakeholders → genre routing → drafting → four-layer revision) and refuses to draft until the audience and objective are settled.
+
+**Why bundle two separate humanizer skills?**  
+English and Chinese AI-writing tells differ completely. The pipeline routes English output through `guardian-style-writing` + `humanizer`, and Chinese output through `humanizer-zh`.
+
+**Which AI agents does it work with?**  
+Claude Code, Codex, Antigravity, and any agent that reads `SKILL.md` directories. Run `./install.sh` (or copy `skills/*` into `~/.agents/skills/`).
+
+## Related AI Agent Skills
+
+| Repository | Purpose |
+| --- | --- |
+| [html-ppt-editor](https://github.com/IcarusYe12138/html-ppt-editor) | Universal Material 3 Expressive preview HUD, in-browser visual editor, 15-locale/RTL UI, and vector PDF exporter for HTML decks |
+| [corporate-writing-skills](https://github.com/IcarusYe12138/corporate-writing-skills) | Bundled PR & corporate communications suite with Guardian-style English register and EN/ZH anti-AI polish |
+| [latex-cv](https://github.com/IcarusYe12138/latex-cv) | Prebuilt XeLaTeX CV/resume templates and agent-driven workflow to shape, page-fit, and compile PDFs |
+| [portfolio-site-kit](https://github.com/IcarusYe12138/portfolio-site-kit) | Zero-build trilingual (EN / 简中 / 繁中) personal portfolio static-site methodology for global + mainland-China reach |
+| [html-research-dashboard](https://github.com/IcarusYe12138/html-research-dashboard) | Single-file, zero-dependency HTML decision dashboards & research reports (Linear, Apple/Kimi, news-press skins) |
+| [polyu-course-site](https://github.com/IcarusYe12138/polyu-course-site) | Unofficial PolyU student skill turning syllabi and assignment briefs into bilingual HTML course pages |
+| [apa7-citation](https://github.com/IcarusYe12138/apa7-citation) | Complete APA 7th edition citation, reference-list, hanging-indent, and APA 6→7 rules for academic writing |
+| [codex-transcript](https://github.com/IcarusYe12138/codex-transcript) | Export Codex CLI JSONL session logs into single-file bilingual HTML transcripts with redacted secrets |

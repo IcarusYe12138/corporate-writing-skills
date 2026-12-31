@@ -1,6 +1,6 @@
 # Corporate Writing Skills
 
-[English](README.md) | [简体中文](README.zh-CN.md) | 繁體中文
+[English](README.md) | 繁體中文（香港） | [简体中文](README.zh-CN.md)
 
 ![Format](https://img.shields.io/badge/Format-Agent%20Skill-2F2FE4?style=flat-square)
 ![Workflow](https://img.shields.io/badge/Workflow-Five--Phase-2F2FE4?style=flat-square)
@@ -178,7 +178,7 @@ corporate-writing-skills/
 │       ├── README.md
 │       └── BUNDLED.md                     # 上游位址與更新方式
 ├── LICENSE
-└── README.md / README.zh-CN.md / README.zh-TW.md
+└── README.md / README.zh-CN.md / README.zh-HK.md
 ```
 
 ## 設計說明
@@ -206,3 +206,16 @@ corporate-writing-skills/
 - `humanizer-zh` —— MIT，[歸藏](https://github.com/op7418/Humanizer-zh)，為 `blader/humanizer` 的中文譯本，並參考 [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop)。原樣再分發，授權完整保留。
 - `guardian-style-writing` —— 為本套件撰寫，取材自 [The Guardian style guide](https://www.theguardian.com/guardian-observer-style-guide-a)。
 - `corporate-writing-skills` —— 為本套件撰寫。
+
+## 相關 AI Agent Skills
+
+| 倉庫 | 用途 |
+| --- | --- |
+| [html-ppt-editor](https://github.com/IcarusYe12138/html-ppt-editor) | 通用 Material 3 Expressive HTML 簡報預覽 HUD、可視化編輯器、15 語系/RTL 與矢量 PDF 匯出 |
+| [corporate-writing-skills](https://github.com/IcarusYe12138/corporate-writing-skills) | 企業傳播與公關寫作套件：持份者分析、8 類文體、衛報體例與中英去 AI 腔 |
+| [latex-cv](https://github.com/IcarusYe12138/latex-cv) | 預製 XeLaTeX 履歷範本與 Agent 工作流：迭代打磨、控頁數並匯出可投遞 PDF |
+| [portfolio-site-kit](https://github.com/IcarusYe12138/portfolio-site-kit) | 零建構三語（EN / 简中 / 繁中）個人作品集靜態站方法論，兼顧海外與內地訪問 |
+| [html-research-dashboard](https://github.com/IcarusYe12138/html-research-dashboard) | 單文件零依賴 HTML 決策儀表板與調研報告（Linear、Apple/Kimi、報刊風格） |
+| [polyu-course-site](https://github.com/IcarusYe12138/polyu-course-site) | 非官方理大（PolyU）學生工具：將課程大綱與作業要求轉為雙語單文件 HTML 網頁 |
+| [apa7-citation](https://github.com/IcarusYe12138/apa7-citation) | 完整 APA 第 7 版引用、參考文獻列表、懸掛縮排與 APA 6→7 規則 |
+| [codex-transcript](https://github.com/IcarusYe12138/codex-transcript) | 將 Codex CLI JSONL 會話匯出為雙語單文件 HTML 審計記錄（自動脫敏） |

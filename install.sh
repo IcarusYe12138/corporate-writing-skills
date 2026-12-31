@@ -2,7 +2,7 @@
 # Install the corporate-writing bundle into your agent's skills directory.
 #
 # Usage:
-#   ./install.sh                      # install all three skills
+#   ./install.sh                      # install all four skills
 #   ./install.sh --only corporate-writing-skills
 #   ./install.sh --target ~/.claude/skills
 #   ./install.sh --link               # symlink instead of copy (stays in sync with the repo)
